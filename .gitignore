@@ -1,0 +1,15 @@
+/bin/
+/.tmp/
+/web/node_modules/
+/web/dist/
+/output/
+*.pcap
+*.pcapng
+*.sqlite*
+*.keylog
+.env
+.env.*
+!.env.example
+report.html
+report.json
+report.md
