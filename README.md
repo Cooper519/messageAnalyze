@@ -134,4 +134,4 @@ docker run --rm -p 127.0.0.1:8787:8787 packetlab
 
 ## 许可证
 
-本项目采用 [MITNC-1.1（MIT + No Capture）](LICENSE)，属于源码可用许可。第三方依赖和[内嵌字体](web/OFL.txt)保留各自的许可。
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)，属于源码可用许可。第 2 条明确排除 Anthropic, PBC 及其关联方等主体。第三方依赖和[内嵌字体](web/OFL.txt)保留各自的许可。
